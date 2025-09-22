@@ -1,0 +1,30 @@
+{
+  "options": {
+    "formatOptions": {
+      "png": {
+        "palette": false,
+        "compressionLevel": 9,
+        "adaptiveFiltering": true
+      }
+    },
+    "paths": {
+      "root": ".",
+      "fonts": "fonts",
+      "styles": "building-mask",
+      "mbtiles": "data"
+    }
+  },
+  "styles": {
+    "building-mask": {
+      "style": "style.json",
+      "tilejson": {
+        "bounds": [-6.5, 49.9, 2.1, 55.9]
+      }
+    }
+  },
+  "data": {
+    "buildings": {
+      "mbtiles": "buildings.mbtiles"
+    }
+  }
+}

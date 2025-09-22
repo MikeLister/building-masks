@@ -1,0 +1,31 @@
+{
+  "version": 8,
+  "name": "Building Mask",
+  "sources": {
+    "buildings": {
+      "type": "vector",
+      "url": "mbtiles://buildings"
+    }
+  },
+  "layers": [
+    {
+      "id": "background",
+      "type": "background",
+      "paint": {
+        "background-color": "white",
+        "background-opacity": 1
+      }
+    },
+    {
+      "id": "buildings",
+      "type": "fill",
+      "source": "buildings",
+      "source-layer": "buildings",
+      "paint": {
+        "fill-color": "black",
+        "fill-opacity": 1,
+        "fill-antialias": false
+      }
+    }
+  ]
+}
